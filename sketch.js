@@ -3,5 +3,8 @@ function setup() {
 }
 
 function draw() {
-    background(220);
+    background('purple');
+    ellipse(200, 400, 200, 200);
+    noStroke();
+    fill('orange');
 }
